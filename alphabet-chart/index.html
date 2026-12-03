@@ -555,4 +555,5 @@ au.addEventListener('error',()=>{if(!cur)return;cur.classList.remove('play');cur
 document.querySelectorAll('.card[data-a]').forEach(c=>c.addEventListener('click',()=>{if(cur===c&&!au.paused){stopAll();qsec=null;return}play(c,false)}));
 document.querySelectorAll('.pa').forEach(b=>b.addEventListener('click',()=>{const on=b.classList.contains('on');stopAll();qsec=null;if(on)return;
  queue=[...document.querySelectorAll('#'+b.dataset.sec+' .card[data-a]')];qsec=b.dataset.sec;b.classList.add('on');b.querySelector('.ic').textContent='■';b.querySelector('.lb').textContent='Stop';
- play(queue.shift(),true)}));</script></body></html>
+ play(queue.shift(),true)}));</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "51dd083cc9524909a41d16c89cca7931"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
